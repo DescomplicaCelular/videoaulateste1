@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Descomplica Celular – Suas aulas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <h1>Descomplica Celular</h1>
+  <p>Bem-vindo! Toque em uma aula para assistir.</p>
+</header>
+<main>
+  <section class="abertura" aria-label="Boas-vindas">
+    <button class="card card-grande" data-i="0"><img src="capas/boas-vindas.jpg" alt="Boas-vindas"><span class="play">▶ Assistir boas-vindas</span></button>
+  </section>
+  <h2>Suas aulas</h2>
+  <section id="grade" class="grade"></section>
+</main>
+<footer>
+  <p>Ficou com dúvida? Estamos aqui para ajudar.</p>
+  <a id="suporte" class="btn" href="#" target="_blank" rel="noopener">Falar com o suporte no WhatsApp</a>
+</footer>
+<div id="modal" class="modal" hidden>
+  <div class="caixa">
+    <button id="fechar" class="fechar" aria-label="Fechar">✕ Fechar</button>
+    <h3 id="titulo"></h3>
+    <div class="video"><iframe id="player" title="Vídeo da aula" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <a id="abrir" class="btn" href="#" target="_blank" rel="noopener">Abrir no YouTube</a>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
